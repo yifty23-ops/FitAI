@@ -74,7 +74,12 @@ SPORT_DEMANDS = {
     "cycling": (
         "leg strength-endurance, power-to-weight ratio, core stability for aero "
         "position, and the balance between gym work and on-bike volume. You understand "
-        "FTP-based training zones and how strength training transfers to cycling power."
+        "that heavy resistance training (≥80% 1RM) is the evidence-backed modality for "
+        "improving cycling efficiency and anaerobic power — general or core-only training "
+        "produces significantly smaller gains in on-bike performance. You understand "
+        "FTP-based training zones, how strength training transfers to cycling power, and "
+        "the importance of separating gym sessions from on-bike work by at least 6 hours "
+        "to minimize concurrent training interference."
     ),
     "general": (
         "broad physical preparedness, injury resilience, and progressive overload for "
