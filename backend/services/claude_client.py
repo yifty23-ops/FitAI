@@ -191,7 +191,7 @@ SPORT-SPECIFIC RULES:
 16. SPORT WEEKLY HOURS: Factor these hours into total training stress calculation. If sport_weekly_hours > 15, gym volume must be conservative. The gym program is SUPPLEMENTAL — it must not compromise sport performance.
 
 17. If competition is <4 weeks away: shift toward sport-specific power, reduce gym volume significantly.
-18. If competition is <2 weeks away: begin taper — reduce volume 50%, maintain intensity.
+18. If competition is <2 weeks away: begin taper — reduce volume 30-50% (strength-dominant sports toward 30-40%; endurance-dominant sports toward 50-60%), maintain intensity.
 """
 
 
@@ -298,7 +298,7 @@ RULES:
 ADAPT_ELITE_SUFFIX = """
 SPORT-SPECIFIC RULES:
 8. If competition is <4 weeks away: shift toward sport-specific power, reduce volume
-9. If competition is <2 weeks away: begin taper — reduce volume 50%, maintain intensity
+9. If competition is <2 weeks away: begin taper — reduce volume 30-50% (strength-dominant sports toward 30-40%; endurance-dominant sports toward 50-60%), maintain intensity
 10. Flag any exercise that may compromise {sport} training (e.g., heavy deadlifts before a high-volume swim week)
 11. Consider total training stress: gym + {sport} sessions combined
 

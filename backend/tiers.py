@@ -20,9 +20,11 @@ SPORT_DEMANDS = {
     "swimming": (
         "shoulder stability and mobility, rotational core power, lat and posterior "
         "chain strength, kick power through ankle plantar flexion and hip flexor "
-        "development (ankle flexibility drives >75% of dolphin-kick propulsion force "
-        "— prioritize ankle mobility and tibialis/calf strength alongside hip flexor "
-        "work), and the critical balance between dryland training and pool volume. "
+        "development (ankle plantar flexibility is a critical performance determinant "
+        "for dolphin kick — restricting plantar flexion range significantly reduces "
+        "kick velocity, and improving it meaningfully improves undulatory underwater "
+        "swimming speed; Kuhn & Legerlotz, 2022, Frontiers Sports Active Living), "
+        "and the critical balance between dryland training and pool volume. "
         "You understand taper protocols for competition peaks and how to periodize "
         "strength work around high-yardage training blocks."
     ),
@@ -74,7 +76,11 @@ SPORT_DEMANDS = {
     "cycling": (
         "leg strength-endurance, power-to-weight ratio, core stability for aero "
         "position, and the balance between gym work and on-bike volume. You understand "
-        "FTP-based training zones and how strength training transfers to cycling power."
+        "FTP-based training zones and how strength training transfers to cycling power. "
+        "Prioritize heavy compound lower-body strength work (≥80% 1RM, ~2 sessions/week) "
+        "— this intensity specifically improves cycling economy, lactate threshold power "
+        "output, and VO2max-related power (Llanos-Lagos et al., 2025, European Journal "
+        "of Applied Physiology)."
     ),
     "general": (
         "broad physical preparedness, injury resilience, and progressive overload for "
