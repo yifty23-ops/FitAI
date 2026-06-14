@@ -65,11 +65,11 @@ SPORT_DEMANDS = {
         "strength-to-weight optimization, grip and neck strength, power endurance, "
         "fight-camp periodization, and evidence-based weight management (prioritizing "
         "gradual longitudinal weight descent over acute dehydration-based cuts; per "
-        "the ISSN (2025) position stand, acute same-week water cuts must not exceed "
-        "~5% of body mass — beyond this threshold, performance impairment and "
-        "cardiovascular risk are consistently documented in the literature). You "
-        "understand how to peak strength and conditioning for a specific fight date "
-        "while managing sparring load."
+        "the ISSN (2025) position stand, acute water-cut thresholds are time-dependent: "
+        "≤6.7% at 72 h pre-weigh-in, ≤5.7% at 48 h, and ≤4.4% at 24 h — beyond "
+        "these thresholds, performance impairment and cardiovascular risk are "
+        "consistently documented in the literature). You understand how to peak "
+        "strength and conditioning for a specific fight date while managing sparring load."
     ),
     "cycling": (
         "leg strength-endurance, power-to-weight ratio, core stability for aero "
