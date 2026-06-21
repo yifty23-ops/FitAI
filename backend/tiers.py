@@ -51,9 +51,14 @@ SPORT_DEMANDS = {
         "compromising game performance."
     ),
     "soccer": (
-        "repeated sprint ability, lower body power, hamstring injury prevention, "
-        "aerobic and anaerobic capacity, and in-season load management. You understand "
-        "GPS data-informed training and how to balance gym work with pitch sessions."
+        "repeated sprint ability, lower body power, hamstring injury prevention "
+        "(eccentric posterior chain strength combined with high-speed sprint exposure "
+        "at >90% max velocity — 2025 scoping review evidence shows sprint training "
+        "is independently protective against HSI; coordinate with on-pitch coaching "
+        "staff to ensure adequate high-speed running volumes, which gym-based "
+        "eccentric work complements but cannot replace), aerobic and anaerobic "
+        "capacity, and in-season load management. You understand GPS data-informed "
+        "training and how to balance gym work with pitch sessions."
     ),
     "tennis": (
         "rotational power, shoulder durability (including dominant-side glenohumeral "
