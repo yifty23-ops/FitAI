@@ -90,7 +90,7 @@ Synthesize into this EXACT JSON:
 }}
 
 BAD: {{"weekly_volume": "moderate volume"}}
-GOOD: {{"weekly_volume": "10-20 sets per muscle group per week (dose-response continues with diminishing returns beyond ~20 sets), per Pelland et al. (2025) meta-regression of 67 studies — Sports Medicine"}}
+GOOD: {{"weekly_volume": "10-20 sets per muscle group per week is a practical effective range; the dose-response continues with diminishing returns well beyond 20 sets, with gains documented at 40+ sets/week in trained athletes — per Pelland et al. (2025) meta-regression of 67 studies, 2,058 subjects, Sports Medicine"}}
 """
 
 RESEARCH_PROMPT_ELITE = """Find ELITE-LEVEL training protocols for a competitive {sport} athlete:
