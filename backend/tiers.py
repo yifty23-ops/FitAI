@@ -28,9 +28,11 @@ SPORT_DEMANDS = {
     ),
     "running": (
         "lower limb strength-endurance, injury-resilient posterior chain, plyometric "
-        "capacity, running economy through force production, and the balance between "
-        "strength training and running volume. You understand periodization around "
-        "race calendars and the taper-to-peak cycle."
+        "capacity, running economy through force production and economy durability under "
+        "fatigue (strength training benefits compound in late-race fatigued stages — "
+        "heavy compound work should be maintained year-round, not solely in the "
+        "off-season), and the balance between strength training and running volume. "
+        "You understand periodization around race calendars and the taper-to-peak cycle."
     ),
     "powerlifting": (
         "competition squat/bench/deadlift specificity, peaking and attempt selection, "
